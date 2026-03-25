@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luna Beauty Store - Cosmetici Biologici a Brescia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --green-primary: #6B886B;
+            --green-light: #EBF1EC;
+            --pink-primary: #EE98B7;
+            --pink-light: #FAECF1;
+            --bg-color: #FEF8F8;
+            --text-dark: #333333;
+            --text-gray: #666666;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-gray);
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3, h4, .font-serif {
+            font-family: 'Playfair Display', serif;
+            color: var(--text-dark);
+        }
+
+        .text-green-primary { color: var(--green-primary); }
+        .text-pink-primary { color: var(--pink-primary); }
+        .bg-green-primary { background-color: var(--green-primary); }
+        .bg-green-light { background-color: var(--green-light); }
+        .bg-pink-light { background-color: var(--pink-light); }
+
+        .nav-link:hover {
+            color: var(--green-primary);
+        }
+
+        .section-padding {
+            padding: 4rem 1.5rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            border: 1px solid rgba(0,0,0,0.02);
+            overflow: hidden;
+        }
+
+        .lipstick-icon {
+            transform: rotate(-45deg);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 bg-white shadow-sm border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center gap-1">
+                    <span class="text-xl font-bold tracking-wide text-green-primary" style="color: var(--green-primary)">LUNA</span>
+                    <span class="text-xl italic font-light" style="color: var(--pink-primary)">Beauty Store</span>
+                </div>
+
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link font-medium transition text-gray-600">Home</a>
+                    <a href="#filosofia" class="nav-link font-medium transition text-gray-600">Filosofia</a>
+                    <a href="#reparti" class="nav-link font-medium transition text-gray-600">I Reparti</a>
+                    <a href="#contatti" class="nav-link font-medium transition text-gray-600">Contatti</a>
+                </div>
+
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" style="color: var(--green-primary)">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="pt-28 pb-12 px-6 max-w-7xl mx-auto">
+        <div class="max-w-2xl">
+            <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">
+                Bellezza<br>
+                <span class="font-serif italic text-green-primary" style="color: var(--green-primary)">Semplice</span>,<br>
+                Naturale,<br>
+                Sicura.
+            </h1>
+
+            <p class="text-lg md:text-xl mb-8 leading-relaxed text-gray-600">
+                Prodotti biologici pensati per rispettare la tua pelle e l'ambiente. Scopri il fascino della natura nel cuore di Brescia.
+            </p>
+
+            <a href="#reparti" class="inline-block bg-green-primary text-white px-8 py-3 rounded-full text-base font-medium transition hover:opacity-90">
+                Esplora lo Store
+            </a>
+        </div>
+    </section>
+
+    <section id="filosofia" class="bg-white section-padding">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-8">La Nostra Visione</h2>
+
+            <p class="text-xl italic text-gray-500 mb-16 px-4">
+                "Crediamo in una bellezza rispettosa, dove ogni ingrediente è scelto con cura per farti sentire tranquilla su ciò che metti sul tuo viso."
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="flex flex-col items-center">
+                    <div class="w-20 h-20 rounded-full bg-pink-light flex items-center justify-center mb-4">
+                        <i class="fas fa-heart text-2xl" style="color: var(--pink-primary)"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Pelle Sensibile</h3>
+                    <p class="text-gray-500 text-sm px-4">Formule delicate e testate per le pelli più esigenti.</p>
+                </div>
+
+                <div class="flex flex-col items-center">
+                    <div class="w-20 h-20 rounded-full bg-green-light flex items-center justify-center mb-4">
+                        <i class="fas fa-seedling text-2xl" style="color: var(--green-primary)"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">100% Biologico</h3>
+                    <p class="text-gray-500 text-sm px-4">Solo ingredienti naturali, certificati e sicuri.</p>
+                </div>
+
+                <div class="flex flex-col items-center">
+                    <div class="w-20 h-20 rounded-full bg-pink-light flex items-center justify-center mb-4">
+                        <i class="fas fa-globe-americas text-2xl" style="color: var(--pink-primary)"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Sostenibile</h3>
+                    <p class="text-gray-500 text-sm px-4">Un impegno concreto per il rispetto dell'ambiente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reparti" class="section-padding max-w-7xl mx-auto">
+        <h2 class="text-4xl md:text-5xl font-bold mb-10 text-center">I Nostri Reparti</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+            <div class="card shadow-lg border border-gray-100">
+                <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Reparto Skincare" class="w-full h-64 object-cover">
+                <div class="p-8 md:p-10">
+                    <div class="flex items-center gap-4 mb-6">
+                        <i class="fas fa-leaf text-3xl" style="color: var(--green-primary)"></i>
+                        <h3 class="text-3xl font-bold">Skincare &<br>Routine</h3>
+                    </div>
+
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        Un angolo dedicato alla cura quotidiana. Qui troverai tutto il necessario per una pelle luminosa e sana, con prodotti specifici per ogni esigenza.
+                    </p>
+
+                    <ul class="space-y-4 text-gray-700">
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check" style="color: var(--green-primary)"></i>
+                            Struccanti Oleosi e Bifasici
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check" style="color: var(--green-primary)"></i>
+                            Detergenti Viso Delicati
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check" style="color: var(--green-primary)"></i>
+                            Creme Viso Idratanti e Nutrienti
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card shadow-lg border border-gray-100">
+                <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Reparto Make-up" class="w-full h-64 object-cover">
+                <div class="p-8 md:p-10">
+                    <div class="flex items-center gap-4 mb-6">
+                        <i class="fas fa-pen text-3xl lipstick-icon" style="color: var(--pink-primary)"></i>
+                        <h3 class="text-3xl font-bold">Make-up Naturale</h3>
+                    </div>
+
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        Il colore incontra il benessere. Scopri i nostri trucchi realizzati con pigmenti minerali e ingredienti bio che non occludono i pori.
+                    </p>
+
+                    <ul class="space-y-4 text-gray-700">
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check" style="color: var(--pink-primary)"></i>
+                            Fondotinta Minerali
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check" style="color: var(--pink-primary)"></i>
+                            Rossetti e Gloss Biologici
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check" style="color: var(--pink-primary)"></i>
+                            Palette Occhi Naturali
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check" style="color: var(--pink-primary)"></i>
+                            Area Prove con Specchio
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-5xl mx-auto py-16 px-6 bg-white rounded-3xl shadow-lg border border-gray-100">
+            <div class="max-w-xl">
+                <h2 class="text-4xl font-serif italic mb-6" style="color: var(--green-primary)">Il nostro piccolo<br>rifugio</h2>
+                <div class="space-y-6 text-gray-600 leading-relaxed text-lg">
+                    <p>
+                        Anche se siamo in uno spazio intimo di 31 metri quadrati, ogni centimetro è stato pensato per farti sentire accolta.
+                    </p>
+                    <p>
+                        Abbiamo organizzato il negozio per essere intuitivo e rilassante, con un'area dedicata alla prova dei prodotti dove possiamo darti consigli personalizzati per la tua pelle.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contatti" class="bg-white section-padding">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="w-full md:w-1/2">
+                <h2 class="text-4xl font-bold mb-4">Vieni a trovarci</h2>
+                <p class="text-gray-600 mb-10 text-lg">Ci troviamo nel cuore di Brescia, in una posizione comoda e facile da raggiungere.</p>
+
+                <div class="space-y-6">
+                    <div class="flex items-start gap-5">
+                        <div class="w-12 h-12 rounded-full bg-green-light flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-map-marker-alt" style="color: var(--green-primary)"></i>
+                        </div>
+                        <div class="pt-1">
+                            <h4 class="font-bold text-lg mb-1">Indirizzo</h4>
+                            <p class="text-gray-600">Via Guglielmo Marconi<br>Brescia (BS)</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-5">
+                        <div class="w-12 h-12 rounded-full bg-pink-light flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-clock" style="color: var(--pink-primary)"></i>
+                        </div>
+                        <div class="pt-1">
+                            <h4 class="font-bold text-lg mb-1">Orari di Apertura</h4>
+                            <p class="text-gray-600 italic">Lunedì – Sabato</p>
+                            <p class="text-gray-600 mb-1">9:30 – 12:30 / 15:00 – 19:00</p>
+                            <p class="text-gray-400">Domenica: Chiuso</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-5">
+                        <div class="w-12 h-12 rounded-full bg-green-light flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-envelope" style="color: var(--green-primary)"></i>
+                        </div>
+                        <div class="pt-1">
+                            <h4 class="font-bold text-lg mb-1">Contatti</h4>
+                            <p class="text-gray-600">info@lunabeautystore.it<br>+39 030 123 4567</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="w-full md:w-1/2 h-[400px] rounded-2xl overflow-hidden shadow-inner border border-gray-100">
+                <iframe
+                    src="https://www.google.com/maps?q=Via+Guglielmo+Marconi,+Brescia&output=embed"
+                    width="100%"
+                    height="100%"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-white py-10 border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="flex justify-center items-center gap-1 mb-4">
+                <span class="text-xl font-bold text-green-primary" style="color: var(--green-primary)">LUNA</span>
+                <span class="text-xl italic font-light" style="color: var(--pink-primary)">Beauty Store</span>
+            </div>
+            <p class="text-sm text-gray-500">
+                &copy; 2024 Luna Beauty Store. Bellezza biologica a Brescia.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('mobile-menu-button');
+
+        menuBtn.addEventListener('click', () => {
+            console.log('Menu toggle clicked');
+            // Logica per il menu mobile qui
+        });
+    </script>
+</body>
+</html>
